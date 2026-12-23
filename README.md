@@ -79,7 +79,7 @@
 - **Python:** Fundamentos Essenciais · Estruturas Fundamentais · Programação Orientada a Objetos · Bibliotecas Essenciais (Pandas, NumPy, Matplotlib)
 - **Banco de dados:** Fundamentos de Banco de Dados e SQL
 
-### Enap — Escola Nacional de Administração Pública
+### Enap: Escola Nacional de Administração Pública
 - **Excel:** Introdução · Intermediário · Avançado
 - **Estatística:** fundamentos para análise de dados
 
