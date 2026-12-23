@@ -2,7 +2,7 @@
 
 # Vinícius Aniceto
 
-### Análise de Dados | Automação de Processos
+### 📊 Análise de Dados | ⚙️ Automação de Processos
 
 **Python · SQL · Excel · Power BI**
 
@@ -15,22 +15,25 @@
 
 ## 📌 Sobre
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na FAETERJ, com interesse em usar análise de dados para melhorar processos administrativos.
-
-Trabalho com **Python, SQL, Excel e Power BI** para automatizar tarefas, organizar dados e gerar análises. Tenho conhecimento de arquitetura MVC, Programação Orientada a Objetos e modelagem de banco de dados.
+- **Quem sou:** estudante de Análise e Desenvolvimento de Sistemas na FAETERJ
+- **Interesse:** usar análise de dados para melhorar processos administrativos
+- **Atuação:** automatizar tarefas, organizar dados e gerar análises com Python, SQL, Excel e Power BI
+- **Base técnica:** arquitetura MVC, Programação Orientada a Objetos e modelagem de banco de dados
 
 ---
 
 ## 🎓 Formação
 
-**FAETERJ-Rio** — Curso Superior de Tecnologia (CST) em Análise e Desenvolvimento de Sistemas
-`fev de 2024 – dez de 2027 (em curso)`
+### FAETERJ-Rio
+- **Curso:** Curso Superior de Tecnologia (CST) em Análise e Desenvolvimento de Sistemas
+- **Período:** fev de 2024 – dez de 2027
+- **Situação:** em curso
 
 ---
 
 ## 🛠️ Stack e competências
 
-### Dados e automação
+### 📊 Dados e automação
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -39,38 +42,59 @@ Trabalho com **Python, SQL, Excel e Power BI** para automatizar tarefas, organiz
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-Limpeza de dados · Visualização de dados · Estatística · Análise de dados
+- **Python:** automação de tarefas e tratamento de dados
+- **Pandas e NumPy:** preparação, limpeza e análise de bases
+- **SQL:** consultas, filtragem e junção de tabelas
+- **Excel:** planilhas, funções e organização de dados
+- **Power BI:** dashboards e visualização de indicadores
+- **Estatística:** fundamentos para análise de dados
 
-### Desenvolvimento e banco de dados
+### 💻 Desenvolvimento e banco de dados
 
-Programação Orientada a Objetos (POO) · Estruturas de dados · Arquitetura MVC · Modelagem de dados · Banco de dados · Bancos de dados relacionais
+- **POO:** classes, objetos, herança e polimorfismo
+- **Estruturas de dados:** listas, tuplas, dicionários e conjuntos
+- **Arquitetura MVC:** organização de aplicações em camadas
+- **Modelagem de dados:** entidades, relacionamentos e atributos
+- **Banco de dados:** bancos relacionais e consultas SQL
 
-### Geoprocessamento
+### 🗺️ Geoprocessamento
 
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
 
-Geoprocessamento · SIG · Cartografia · Análise espacial · Controle de qualidade · Google Maps · Google Earth
+- **QGIS:** trabalho com mapas e dados territoriais
+- **Cartografia e SIG:** bases cartográficas e análise espacial
+- **Controle de qualidade:** conferência e consistência dos dados
+- **Ferramentas:** Google Maps e Google Earth
 
-### Outras
+### 📎 Outras
 
-Microsoft Word · Inglês (intermediário)
+- **Microsoft Word:** edição e formatação de documentos
+- **Inglês:** nível intermediário
 
 ---
 
 ## 📜 Certificações
 
-| Instituição | Cursos |
-|---|---|
-| **DIO** | Preparação de Dados com Python — Bibliotecas Essenciais · Fundamentos de Banco de Dados e SQL · Programação Orientada a Objetos · Manipulação de Dados com Estruturas Fundamentais em Python · Fundamentos Essenciais de Python |
-| **Enap** | Excel Avançado · Excel Intermediário · Introdução ao Excel · Estatística |
-| **Fundação Bradesco** | Microsoft Word 2016 — Básico, Intermediário e Avançado |
-| **EGPCE** | Cartografia Básica e Introdução ao Geoprocessamento com QGIS |
+### DIO
+- **Python:** Fundamentos Essenciais · Estruturas Fundamentais · Programação Orientada a Objetos · Bibliotecas Essenciais (Pandas, NumPy, Matplotlib)
+- **Banco de dados:** Fundamentos de Banco de Dados e SQL
+
+### Enap — Escola Nacional de Administração Pública
+- **Excel:** Introdução · Intermediário · Avançado
+- **Estatística:** fundamentos para análise de dados
+
+### Fundação Bradesco
+- **Microsoft Word 2016:** Básico · Intermediário · Avançado
+
+### Escola de Gestão Pública do Estado do Ceará
+- **Cartografia e QGIS:** introdução ao geoprocessamento
 
 ---
 
 ## 📂 Projetos
 
-> Projetos SQL e apresentações da faculdade — em organização neste perfil.
+- **Projetos SQL:** modelagem e consultas em bancos relacionais *(em organização)*
+- **Apresentações da faculdade:** algoritmos e complexidade *(em organização)*
 
 ---
 
