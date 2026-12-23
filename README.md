@@ -1,71 +1,61 @@
-# Olá! Eu sou o Vinícius 👋
+# Olá! Eu sou o Vinícius Aniceto 👋
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** pela FAETERJ-Rio.
+**Análise de Dados | Automação de Processos | Python, SQL, Excel e Power BI**
 
-Tenho interesse em **Análise de Dados, Desenvolvimento de Sistemas e Tecnologia**, com conhecimentos práticos em Python, Java, JavaScript, C, SQL, Excel e Power BI.
+## 📌 Sobre
 
-## 🚀 Sobre mim
+Estudante de Análise e Desenvolvimento de Sistemas na FAETERJ, com interesse em usar análise de dados para melhorar processos administrativos.
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-- 📊 Interesse em Análise de Dados
-- 💻 Conhecimentos em desenvolvimento de sistemas
-- 🗄️ Conhecimentos em bancos de dados e SQL
-- 📈 Conhecimentos em análise e visualização de dados
-- 🧩 Conhecimentos em Programação Orientada a Objetos e Estruturas de Dados
-- 🏗️ Conhecimentos em arquitetura MVC e princípios SOLID
-- 📚 Atualmente aprimorando meus conhecimentos em tecnologia e análise de dados
+Tenho experiência no IBGE com coleta, tratamento e validação de dados, atualização de bases cartográficas e controle de qualidade das informações. Trabalho com Python, SQL, Excel e Power BI para automatizar tarefas, organizar dados e gerar análises, e também com QGIS e geoprocessamento para dados espaciais.
 
-## 🛠️ Principais competências
+Destaco atenção a detalhes, pensamento analítico e facilidade para aprender novas ferramentas. Busco oportunidades na área de dados para aplicar e desenvolver essas competências.
 
-### 📊 Dados
+## 💼 Experiência
 
-- Python
-- SQL
-- Microsoft Excel
-- Microsoft Power BI
-- Estatística
+### Agente Censitário de Pesquisas e Mapeamento — IBGE
+*Temporário · dez de 2023 – mai de 2025 (1 ano e 6 meses) · Híbrido*
 
-### 💻 Desenvolvimento
+Atuação na coleta, atualização e validação de dados estatísticos e geoespaciais das pesquisas do IBGE, com conferência e controle de qualidade das informações coletadas em campo e nos sistemas.
 
-- Java
-- JavaScript
-- C
-- HTML
-- CSS
-- Programação Orientada a Objetos (POO)
-- Estruturas de Dados
-- Arquitetura MVC
-- Princípios SOLID
+**Projeto no IBGE:** atualização de bases cartográficas, incluindo a **Base Cartográfica Vetorial Contínua**, utilizando QGIS, Google Earth e Google Maps no trabalho com mapas e dados territoriais.
 
-### 🗄️ Banco de Dados
+- Contato com a população durante as pesquisas de campo
+- Cumprimento de prazos e trabalho em equipe
+- Competências: QGIS · Geoprocessamento · SIG · Cartografia · Análise espacial · Controle de qualidade · Google Maps · Google Earth
 
-- SQL
-- Modelagem de bancos de dados
-- Modelo Conceitual e Relacional
+## 🎓 Formação
+
+**FAETERJ-Rio** — Curso Superior de Tecnologia (CST) em Análise e Desenvolvimento de Sistemas
+*fev de 2024 – dez de 2027 (em curso)*
+
+## 🛠️ Competências
+
+**Dados e automação:** Python · SQL · Pandas · NumPy · Matplotlib · Microsoft Excel · Microsoft Power BI · Limpeza de dados · Visualização de dados · Estatística · Análise de dados
+
+**Desenvolvimento e banco de dados:** Programação Orientada a Objetos (POO) · Estruturas de dados · Modelagem de dados · Banco de dados · Bancos de dados relacionais
+
+**Geoprocessamento:** QGIS · Geoprocessamento · SIG · Cartografia · Análise espacial · Controle de qualidade · Google Maps · Google Earth
+
+**Outras:** Microsoft Word · Inglês (intermediário)
+
+## 📜 Certificações
+
+- Preparação de Dados com Python — Bibliotecas Essenciais (Alura)
+- Manipulação de Dados com Estruturas Fundamentais em Python (Alura)
+- Programação Orientada a Objetos (Alura)
+- Fundamentos Essenciais de Python (Alura)
+- Fundamentos de Banco de Dados e SQL (Alura)
+- Estatística (Alura)
+- Cartografia Básica e Introdução ao Geoprocessamento com QGIS (EGPCE)
+- Excel Avançado · Excel Intermediário · Introdução ao Excel (Alura)
+- Microsoft Word 2016 — Básico, Intermediário e Avançado (Alura)
 
 ## 📂 Projetos
 
-Aqui estão alguns dos projetos desenvolvidos durante minha formação:
-
-- **Projetos SQL** — Modelagem e implementação de bancos de dados relacionais.
-- **Algoritmos** — Implementações e estudos de algoritmos e estruturas de dados.
-- **Desenvolvimento Web** — Projetos utilizando HTML, CSS e JavaScript.
-- **Projetos em Java** — Aplicações desenvolvidas durante a graduação.
-
-## 🎯 Objetivo
-
-Busco oportunidades nas áreas de **Análise de Dados** ou **Suporte Administrativo com uso intensivo de dados**, onde possa aplicar meus conhecimentos, desenvolver novas habilidades e contribuir para a equipe.
-
-## 🌎 Idiomas
-
-- 🇧🇷 Português — Nativo
-- 🇺🇸 Inglês — Intermediário
+- [Automação de relatórios com Python e pandas](https://github.com/ViniciusAniceto/gemini-notebook-automacao-relatorios-python-pandas) — estudos sobre automação de relatórios em Excel com Python e pandas
+- Projetos SQL e apresentações da faculdade — em organização neste perfil
 
 ## 📫 Contato
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/vinicius-aniceto/)
-- 📧 **anicetovds@gmail.com**
-
----
-
-⭐ Sinta-se à vontade para explorar meus projetos!
+- 📧 anicetovds@gmail.com
