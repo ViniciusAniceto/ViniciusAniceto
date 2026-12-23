@@ -93,8 +93,8 @@
 
 ## 📂 Projetos
 
-- **Projetos SQL:** modelagem e consultas em bancos relacionais *(em organização)*
-- **Apresentações da faculdade:** algoritmos e complexidade *(em organização)*
+- **[Projeto SQL: App de Transporte](https://github.com/ViniciusAniceto/projeto-sql-transporte):** modelagem conceitual e relacional, tabelas e relacionamentos em SQL/MySQL
+- **[Estudos de Algoritmos](https://github.com/ViniciusAniceto/estudos-algoritmos):** apresentações de Selection Sort, Shell Sort e complexidade de algoritmos
 
 ---
 
