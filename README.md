@@ -6,25 +6,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas na FAETERJ, com interesse em usar análise de dados para melhorar processos administrativos.
 
-### Experiência no IBGE — cartografia
-
-Utilizei o QGIS para atualizar a base a partir de imagens de satélite. Para a vetorização e atualização das feições geográficas, segui a especificação técnica ET-EDGV 3.0.
-
-Também trabalhei no controle de qualidade interno, fazendo revisões cruzadas com a equipe para identificar erros, evitar duplicações e manter a consistência dos dados.
-
-### Competências
-
-Trabalho com Python, SQL, Excel e Power BI para automatizar tarefas, organizar dados e gerar análises, e também com QGIS e geoprocessamento para dados espaciais. Tenho conhecimento de arquitetura MVC.
-
-## 💼 Experiência
-
-### Agente Censitário de Pesquisas e Mapeamento — IBGE
-*Temporário · dez de 2023 – mai de 2025 (1 ano e 6 meses) · Híbrido*
-
-- Atualização da base cartográfica no QGIS a partir de imagens de satélite
-- Vetorização e atualização de feições geográficas seguindo a especificação técnica ET-EDGV 3.0
-- Controle de qualidade interno, com revisões cruzadas com a equipe para identificar erros, evitar duplicações e manter a consistência dos dados
-- Competências: QGIS · Geoprocessamento · SIG · Cartografia · Análise espacial · Controle de qualidade · Google Maps · Google Earth
+Trabalho com Python, SQL, Excel e Power BI para automatizar tarefas, organizar dados e gerar análises. Tenho conhecimento de arquitetura MVC, Programação Orientada a Objetos e modelagem de banco de dados.
 
 ## 🎓 Formação
 
